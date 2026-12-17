@@ -1,0 +1,24 @@
+# OCR & Document AI Workshop (tested with Python 3.12 on Windows 11)
+# Tesseract OCR itself is a separate program, not a pip package.
+# See "0. Setup" in the notebook for how to install it.
+
+# OCR and image processing
+pytesseract==0.3.13
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+numpy==2.5.5
+
+# Data and plotting
+pandas==3.1.2
+matplotlib==3.11.2
+
+# PDF parsing
+pymupdf==2.2
+pdfplumber==0.11.11
+
+# OCR.space API (optional section)
+requests==2.34.2
+
+# Running the notebook
+notebook==7.7.0
+ipykernel==7.4.0
