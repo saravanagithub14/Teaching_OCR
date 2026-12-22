@@ -19,6 +19,10 @@ pdfplumber==0.11.11
 # OCR.space API (optional section)
 requests==2.34.2
 
+# AI food report (app.py)
+groq==1.7.0
+python-dotenv==1.2.4
+
 # Running the notebook
 notebook==7.7.0
 ipykernel==7.4.0
